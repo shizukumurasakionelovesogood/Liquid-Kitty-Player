@@ -1,0 +1,24 @@
+appId: com.example.liquidkittyplayer
+productName: LiquidKittyPlayer
+files:
+  - dist/**
+  - electron/**
+  - icon.png
+extraFiles: []
+asar: true
+directories:
+  output: release
+icon: icon.png
+mac:
+  target: dmg
+  icon: icon.png
+win:
+  target:
+    - nsis
+    - msi
+  icon: icon.png
+  signAndEditExecutable: false
+linux:
+  target: AppImage
+  icon: icon.png
+
